@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Travel Explorer</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<section class="hero">
+
+<div class="overlay">
+
+<h1>✈ Travel Explorer</h1>
+
+<p>Discover New Places Around The World</p>
+
+<button onclick="scrollToSection()">
+Explore
+</button>
+
+</div>
+
+</section>
+
+
+<div class="container">
+
+<div class="card">
+
+<h2>🌍 Destination Quiz</h2>
+
+<h3 id="question"></h3>
+
+<div class="options">
+
+<button onclick="check('a')" id="a"></button>
+
+<button onclick="check('b')" id="b"></button>
+
+</div>
+
+<p id="result"></p>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>🎒 Travel Facts API</h2>
+
+<button onclick="getFact()">
+Get Fact
+</button>
+
+<p id="fact"></p>
+
+</div>
+
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
